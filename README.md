@@ -16,7 +16,7 @@ An HDHomeRun on the same network (tested on a Connect Duo, HDHR5-2DT, on Debian 
 
 ```
 git clone https://github.com/van0014/Linux-player-for-HdHomeRun.git
-cd hdhr-viewer
+cd Linux-player-for-HdHomeRun
 ./install.sh
 ```
 
